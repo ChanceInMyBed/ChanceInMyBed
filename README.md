@@ -24,7 +24,6 @@
 
 ![aa](https://plain-eeur-prod-public.komododecks.com/202611/09/C6yu1Z7GbJ9KESgvtN5N/image.png)
 
->> mine awww... : https://screenapp.io/app/share/RWImQv1dQYHS5NTj7ZpsRqZF
 
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
 
