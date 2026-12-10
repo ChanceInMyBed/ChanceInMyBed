@@ -1,5 +1,7 @@
 <img width="1536" height="2048" alt="Untitled20_20261210161648" src="https://github.com/user-attachments/assets/d0da1c39-4b3a-4a92-9a5a-b0ff6feb812b" />
 
+──────────────────────────────
+
 ᧔ෆ᧓ ![,](https://adriansblinkiecollection.neocities.org/a40.gif) ![.](https://adriansblinkiecollection.neocities.org/g17.gif) ![d](https://adriansblinkiecollection.neocities.org/h15.gif) ![f](https://adriansblinkiecollection.neocities.org/t1.gif) ![e](https://adriansblinkiecollection.neocities.org/z15.gif)᧔ෆ᧓
 
 
