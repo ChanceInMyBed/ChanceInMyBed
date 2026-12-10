@@ -23,11 +23,11 @@
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
- ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . Lalalalaaaa ..
+ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . 𝕷𝖆𝖑𝖆𝖑𝖆𝖑𝖆𝖆𝖆𝖆 . . .
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
-future plans for tha space down here :)
+𝖋𝖚𝖙𝖚𝖗𝖊 𝖕𝖑𝖆𝖓𝖘 𝖋𝖔𝖗 𝖙𝖍𝖆 𝖘𝖕𝖆𝖈𝖊 𝖉𝖔𝖜𝖓 𝖍𝖊𝖗𝖊 :)
 
 <img width="260" height="280" alt="image" src="https://github.com/user-attachments/assets/05255f86-f6bd-4abe-a090-d1f2f0ca686c" />
 
