@@ -23,7 +23,7 @@
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
- ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
+ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . Lalalalaaaa ..
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
