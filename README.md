@@ -16,12 +16,14 @@
 𓆩 𝖔𝖕𝖊𝖓 𝖙𝖔 𝖒𝖆𝖐𝖊 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 ^_^ 𝖆𝖘𝖐 / 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖙𝖔 𝖆𝖉𝖉 𓆪 !
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
+  
+.
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=B2F7F2D1&width=435&lines=You+and+me+baby+!;We+aint+nothing+but+mammals+!;So+lets+do+it+like+they+do+it+on+%2C;Discovery+channel+%3A%29+!" alt="Typing SVG" /></a>
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
-  ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
+ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
 
