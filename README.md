@@ -6,6 +6,6 @@
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
   
-lalallalaaaa make sure to enter straw :D . !   ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
+𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 :D ⏔⏔ෆ⏔⏔ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
