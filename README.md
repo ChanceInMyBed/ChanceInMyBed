@@ -6,7 +6,7 @@
 
 ──────────────────────────────
 
-𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 :D  ⏔⏔ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
+𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 :D  ⏔ ⏔ ⏔ ⏔ ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
 
 𝖇𝖊𝖘𝖙 𝖛𝖎𝖊𝖜𝖊𝖉 𝖔𝖓 𝖕𝖈 𝖙𝖞
 
