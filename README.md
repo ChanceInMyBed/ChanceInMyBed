@@ -1,6 +1,9 @@
 <img width="1536" height="2048" alt="Untitled20_20261210161648" src="https://github.com/user-attachments/assets/d0da1c39-4b3a-4a92-9a5a-b0ff6feb812b" />
 
-<img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
+<img width="442" height="107" alt="image" src="https://github.com/user-attachments/assets/ea617e9a-a1b3-48a1-827f-11649f7f2b95" />
+
+
+
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
@@ -41,3 +44,5 @@
  /></a>
  
  </p> </td> </tr> </table></div>
+
+ <img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
