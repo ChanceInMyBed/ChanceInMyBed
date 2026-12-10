@@ -22,3 +22,7 @@
   ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
 
 ──────────────────────────────
+
+future plans for tha space down here :)
+
+──────────────────────────────
