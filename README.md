@@ -1,5 +1,3 @@
-<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/123d0781-0643-461a-82f8-db9bf4f910e8" />
-
 <img width="1536" height="2048" alt="Untitled20_20261210161648" src="https://github.com/user-attachments/assets/d0da1c39-4b3a-4a92-9a5a-b0ff6feb812b" />
 
 ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
@@ -13,7 +11,7 @@
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
 
-<img width="300" height="40" alt="image" src="https://github.com/user-attachments/assets/aa3ad8fd-a77f-41e6-bfa4-a3f70a4deceb" />
+<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/123d0781-0643-461a-82f8-db9bf4f910e8" />
 
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
