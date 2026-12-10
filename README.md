@@ -6,4 +6,6 @@
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
   
-![blinks](https://adriansblinkiecollection.neocities.org/a11.gif)
+![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
+
+  ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
