@@ -11,6 +11,8 @@
 
 𝖇𝖊𝖘𝖙 𝖛𝖎𝖊𝖜𝖊𝖉 𝖔𝖓 𝖕𝖈 𝖙𝖞
 
+𝖔𝖕𝖊𝖓 𝖙𝖔 𝖒𝖆𝖐𝖊 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 ^_^ 𝖆𝖘𝖐 / 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖙𝖔 𝖆𝖉𝖉 !
+
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
 
 <img width="235" height="40" alt="image" src="https://github.com/user-attachments/assets/76a71be3-a411-4c95-b56c-308bce9c665a" />
