@@ -1,9 +1,6 @@
 <img width="1536" height="2048" alt="Untitled20_20261210161648" src="https://github.com/user-attachments/assets/d0da1c39-4b3a-4a92-9a5a-b0ff6feb812b" />
 
-꒰ྀི───────────────────────────────────────────────────────────────────────꒱ིྀ
-
-᧔ෆ᧓ ![,](https://adriansblinkiecollection.neocities.org/a40.gif) ![.](https://adriansblinkiecollection.neocities.org/g17.gif) ![d](https://adriansblinkiecollection.neocities.org/h15.gif) ![f](https://adriansblinkiecollection.neocities.org/t1.gif) ![e](https://adriansblinkiecollection.neocities.org/z15.gif)᧔ෆ᧓
-
+<img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
