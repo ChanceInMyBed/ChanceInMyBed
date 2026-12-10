@@ -11,7 +11,6 @@
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
 
-<img width="150" height="20" alt="image" src="https://github.com/user-attachments/assets/123d0781-0643-461a-82f8-db9bf4f910e8" />
-
+<img width="235" height="40" alt="image" src="https://github.com/user-attachments/assets/76a71be3-a411-4c95-b56c-308bce9c665a" />
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
