@@ -27,4 +27,8 @@
 
 future plans for tha space down here :)
 
+<img width="260" height="280" alt="image" src="https://github.com/user-attachments/assets/05255f86-f6bd-4abe-a090-d1f2f0ca686c" />
+
+ waiting . . .
+
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
