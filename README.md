@@ -5,3 +5,5 @@
   ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=🇸​🇹​🇦​🇧​🇧​🇪​🇩​+🇵​🇪​🇴​🇵​🇪​🇱​&color=0e6a7c)
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
+  
+![blinks](https://adriansblinkiecollection.neocities.org/a11.gif)
