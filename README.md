@@ -17,10 +17,6 @@
 
   ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
 
-<img width="235" height="40" alt="image" src="https://github.com/user-attachments/assets/76a71be3-a411-4c95-b56c-308bce9c665a" />
-
-  ⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .
-
   ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif)
 
 ꒰ྀི১ ────────────────────────────── ໒꒱ིྀ
