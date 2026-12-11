@@ -17,8 +17,7 @@
 
 𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 ⏔ ⏔ ⏔ ⏔ 
 
-[<img width="88" height="31" alt="image" src="https://github.com/user-attachments/assets/5a33c060-2446-4a3a-9ce0-fff29a833b32" />
-](https://ichancemaxxeds.straw.page)
+[<img width="88" height="31" alt="image" src="https://github.com/user-attachments/assets/043ae3a4-85b8-44f7-a8dd-8ee6a8de07d2" />](https://ichancemaxxeds.straw.page)
 
 𝖇𝖊𝖘𝖙 𝖛𝖎𝖊𝖜𝖊𝖉 𝖔𝖓 𝖕𝖈 𝖙𝖞 ♡
 
