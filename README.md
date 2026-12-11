@@ -41,6 +41,20 @@
 𝖋𝖚𝖙𝖚𝖗𝖊 𝖕𝖑𝖆𝖓𝖘 𝖋𝖔𝖗 𝖙𝖍𝖆 𝖘𝖕𝖆𝖈𝖊 𝖍𝖊𝖗𝖊 :)
 
 <img width="220" height="300" alt="Untitled22_20261211102112" src="https://github.com/user-attachments/assets/2857eb4b-285a-4ff0-824f-01e93d282b12" />
+
+<details><summary> $${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$: </summary>
+
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
+
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝕻𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
+
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#e8d296}\textsf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
  
 ꒰ྀི১ ─────────────────────────────────────── ໒꒱ིྀ
  /></a>
