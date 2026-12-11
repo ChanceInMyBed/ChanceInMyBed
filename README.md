@@ -11,7 +11,7 @@
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> ꒰ྀི⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔ . . .꒱ིྀ
   
-  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=🇸​🇹​🇦​🇧​🇧​🇪​🇩​+🇵​🇪​🇴​🇵​🇪​🇱​&color=0e6a7c)
+  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=Stabbed+losers​&color=7dd3fc)
 
 ──────────────────────────────
 
