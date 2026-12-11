@@ -37,12 +37,9 @@
 
  ![blinks](https://adriansblinkiecollection.neocities.org/buttons/a83.gif) . . . 𝕷𝖆𝖑𝖆𝖑𝖆𝖑𝖆𝖆𝖆𝖆 . . . ![ss](https://camo.githubusercontent.com/b40e4018e99be32e21e3b709c6e1efbb0b7096f0d732c23420695b41c42df21c/68747470733a2f2f36342e6d656469612e74756d626c722e636f6d2f61386332353763346664613735633233623334336233646161393239633338372f626162323764613136613661386630302d32392f7337357837355f63312f303237666166643934643538636436363537373962356439333935656638666363323163626239322e676966)
 
-
-𝖋𝖚𝖙𝖚𝖗𝖊 𝖕𝖑𝖆𝖓𝖘 𝖋𝖔𝖗 𝖙𝖍𝖆 𝖘𝖕𝖆𝖈𝖊 𝖍𝖊𝖗𝖊 :)
-
 <img width="220" height="300" alt="Untitled22_20261211102112" src="https://github.com/user-attachments/assets/2857eb4b-285a-4ff0-824f-01e93d282b12" />
 
-<details><summary> $${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$: </summary>
+<details><summary> $${\color{#7dd3fc}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$:</summary>
 
 $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
 
