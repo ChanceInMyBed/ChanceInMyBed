@@ -28,7 +28,7 @@
 
 ꒰ྀི ──  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔ ── ꒱ིྀ
 
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=B2F7F2D1&width=435&lines=%E1%A7%94%E0%B7%86%E1%A7%93+Darlinggg+you+got+to+let+me+knoow.;%E1%A7%94%E0%B7%86%E1%A7%93+Should+i+stay+or+should+i+go+%3F+%3F+%3F;%E1%A7%94%E0%B7%86%E1%A7%93+If+you+say+you+are+mine;%E1%A7%94%E0%B7%86%E1%A7%93+I'll+be+here+'til+the+end+of+time+." alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1760&pause=1500&color=7DD3FC&width=435&lines=%E1%A7%94%E0%B7%86%E1%A7%93+Darlinggg+you+got+to+let+me+knoow.;%E1%A7%94%E0%B7%86%E1%A7%93+Should+i+stay+or+should+i+go+%3F+%3F+%3F;%E1%A7%94%E0%B7%86%E1%A7%93+If+you+say+you+are+mine;%E1%A7%94%E0%B7%86%E1%A7%93+I'll+be+here+'til+the+end+of+time+." alt="Typing SVG" /></a>
 ꒰ྀི১ ─────────────────────── ໒꒱ིྀ
   
    </p> </td>
