@@ -44,7 +44,7 @@ $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕�
 
 $${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝕻𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
 
 $${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
@@ -53,6 +53,10 @@ $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑�
 $${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pony-town-nominations) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
 $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/pony-town-nominations) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/THE-TEMPIST) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
+
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST)) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
 
 $${\color{#e8d296}\textsf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
  
