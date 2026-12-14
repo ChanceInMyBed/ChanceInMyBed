@@ -56,7 +56,13 @@ $${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒�
 
 $${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/THE-TEMPIST) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
-$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST)) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/Knox-Event) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
+
+$${\color{#ddd3b8}\textbf{꒰ྀི১}}$$ [𝖇𝖎𝖌𝖌𝖊𝖘𝖙 𝖋𝖆𝖓 𝖔𝖋 𝖒𝖒12 !](https://github.com/Bunny-town) $${\color{#ddd3b8}\textbf{ෆ᧓}}$$
+
+$${\color{#7dd3fc}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇 !](https://github.com/Bunny-town) $${\color{#7dd3fc}\textbf{ෆ᧓}}$$
 
 $${\color{#e8d296}\textsf{᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
  
