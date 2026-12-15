@@ -27,7 +27,7 @@
 
 ꒰ྀི ──  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔ ── ꒱ིྀ
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1750&pause=1000&color=B2F7F2D1&width=435&lines=%E1%A7%94%E0%B7%86%E1%A7%93+Dude+%2C+shes+just+not+into+youuuuuu...;%E1%A7%94%E0%B7%86%E1%A7%93+gotta+move+on..+move+onn..;%E1%A7%94%E0%B7%86%E1%A7%93+She's+Just+not+into+you+..;%E1%A7%94%E0%B7%86%E1%A7%93+gotta+move+on..+move+onn..;%E1%A7%94%E0%B7%86%E1%A7%93+Shes+just+not+." alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Pacifico&duration=1750&pause=1000&color=7dd3fc&width=435&lines=%E1%A7%94%E0%B7%86%E1%A7%93+Dude+%2C+shes+just+not+into+youuuuuu...;%E1%A7%94%E0%B7%86%E1%A7%93+gotta+move+on..+move+onn..;%E1%A7%94%E0%B7%86%E1%A7%93+She's+Just+not+into+you+..;%E1%A7%94%E0%B7%86%E1%A7%93+gotta+move+on..+move+onn..;%E1%A7%94%E0%B7%86%E1%A7%93+Shes+just+not+." alt="Typing SVG" /></a>
 ꒰ྀི১ ─────────────────────── ໒꒱ིྀ
   
    </p> </td>
