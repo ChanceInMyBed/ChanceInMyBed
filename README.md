@@ -73,3 +73,16 @@ $${\color{#e8d296}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
  </p> </td> </tr> </table></div>
 
  <img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
+
+ <details><summary>$${\color{#7dd3fc}\textbf{ 𝕯𝖓𝖎 𝖘𝖕𝖊𝖈𝖎𝖋𝖎𝖈 𝖕𝖊𝖔𝖕𝖑𝖊 , 𝖋𝖔𝖗 𝖛𝖆𝖗𝖎𝖔𝖚𝖘 𝖗𝖊𝖆𝖘𝖔𝖓𝖘 𝖒 𝖛𝖊𝖗𝖞 𝖘𝖔𝖗𝖗𝖞 . }}$$ </summary>
+𝖗𝖊𝖆𝖑𝖑𝖞 𝖇𝖎𝖌 𝖇𝖊𝖙𝖗𝖆𝖞𝖆𝖑 / 𝖆𝖇𝖆𝖓𝖉𝖔𝖒𝖊𝖓𝖙 𝖎𝖘𝖘𝖚𝖊𝖘 ,
+
+𝖎𝖋 𝖚 𝖋𝖎𝖓𝖉 𝖚𝖗𝖘𝖊𝖑𝖋 𝖍𝖊𝖗𝖊 𝖉𝖆𝖓𝖐𝖊 𝖉𝖓𝖎
+   
+[1](https://github.com/kxhaneazusxwa) ,
+[2](https://github.com/Beetlesarecoolerthanme) ,
+[3](https://github.com/p0kerchips)
+[4](https://github.com/Tammyyy-25)
+
+𝖈𝖔𝖚𝖑𝖉 𝖍𝖆𝖛𝖊 𝖇𝖑𝖔𝖈𝖐𝖊𝖉 𝖙𝖍𝖔 .
+
