@@ -1,11 +1,15 @@
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+
 <img width="1412" height="2017" alt="Untitled20_20261212131638" src="https://github.com/user-attachments/assets/5d5a06d0-a68b-4ce0-a624-57a5c79b0058" />
+
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
 <img width="240" height="70" alt="image" src="https://github.com/user-attachments/assets/e5b96a90-f3b0-439a-8514-ed87b60e3a2b" /> 
 <img width="240" height="70" alt="image" src="https://github.com/user-attachments/assets/1f48b4ed-6eba-4587-97f8-ccfd5bd36cc1" /> 
 <img width="240" height="70" alt="image" src="https://github.com/user-attachments/assets/4c793222-e272-4d0f-8f31-6aef80b9a146" />
 
 
-
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
@@ -73,6 +77,8 @@ $${\color{#e8d296}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
  </p> </td> </tr> </table></div>
 
  <img width="2048" height="381" alt="Untitled19_20261210135241" src="https://github.com/user-attachments/assets/20eb422b-83fc-4dea-a51c-a57e7e1dbe0e" />
+
+ ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
  <details><summary>$${\color{#7dd3fc}\textbf{ 𝕯𝖓𝖎 𝖘𝖕𝖊𝖈𝖎𝖋𝖎𝖈 𝖕𝖊𝖔𝖕𝖑𝖊 , 𝖋𝖔𝖗 𝖛𝖆𝖗𝖎𝖔𝖚𝖘 𝖗𝖊𝖆𝖘𝖔𝖓𝖘 𝖒 𝖛𝖊𝖗𝖞 𝖘𝖔𝖗𝖗𝖞 . }}$$ </summary>
 𝐢𝐟 𝐲𝐨𝐮 𝐟𝐢𝐧𝐝 𝐲𝐨𝐮𝐫𝐬𝐞𝐥𝐟 𝐡𝐞𝐫𝐞 𝐭𝐡𝐞𝐧 𝐝𝐚𝐧𝐤𝐞 𝐝𝐧𝐢 𝐄𝐕𝐄𝐑 𝐚𝐠𝐚𝐢𝐧 ! ^_^
