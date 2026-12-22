@@ -7,6 +7,14 @@
 
 <div/>
 
+$${\color{#2dd9bf}\textbf{Id g}}$$
+$${\color{#26c4ac}\textbf{ive you}}$$
+$${\color{#15907d}\textbf{my whol}}$$
+$${\color{#126f77}\textbf{e hear}}$$
+$${\color{#0f5070}\textbf{t if i jus}}$$
+$${\color{#0b3f59}\textbf{t cou}}$$
+$${\color{#0a223e}\textbf{ld .}}$$
+
 
 <img width="1412" height="2017" alt="Untitled20_20261212131638" src="https://github.com/user-attachments/assets/5d5a06d0-a68b-4ce0-a624-57a5c79b0058" />
 
