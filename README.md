@@ -4,14 +4,14 @@
 
 <div/>
 
-$${\color{#2dd9bf}\textbf{"Theres a beast that lives inside me , I'm cutting of its hair }}$$
-$${\color{#26c4ac}\textbf{I'll leave it in the basement , I'm not going down there ,}}$$
-$${\color{#15907d}\textbf{It tells me that I love you , It tells me you love me }}$$
-$${\color{#126f77}\textbf{I know i must destroy it , or it will destroy me ,}}$$
-$${\color{#0f5070}\textbf{Please don't call , don't contact me , i dont want to do karaoke .}}$$
-$${\color{#0b3f59}\textbf{I'm getting over you , I'm getting over you .}}$$
-$${\color{#0a223e}\textbf{You don't know , but you are HUNTING me . I need to do my own thing you see . "}}$$
-
+$${\color{#7af6e3}\textbf{"Theres a beast that lives inside me , I'm cutting of its hair }}$$
+$${\color{#2dd9bf}\textbf{I'll leave it in the basement , I'm not going down there ,}}$$
+$${\color{#26c4ac}\textbf{It tells me that I love you , It tells me you love me }}$$
+$${\color{#15907d}\textbf{I know i must destroy it , or it will destroy me ,}}$$
+$${\color{#126f77}\textbf{Please don't call , don't contact me , i dont want to do karaoke .}}$$
+$${\color{#0f5070}\textbf{I'm getting over you , I'm getting over you .}}$$
+$${\color{#0b3f59}\textbf{You don't know , but you are HUNTING me . I need to do my own thing you see . "}}$$
+ 0b3f59
 ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
 <img width="1412" height="2017" alt="Untitled20_20261212131638" src="https://github.com/user-attachments/assets/5d5a06d0-a68b-4ce0-a624-57a5c79b0058" />
