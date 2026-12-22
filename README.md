@@ -7,7 +7,7 @@
 $${\color{#7af6e3}\textbf{"Theres a beast that lives inside me , I'm cutting of its hair }}$$
 $${\color{#2dd9bf}\textbf{I'll leave it in the basement , I'm not going down there ,}}$$
 $${\color{#26c4ac}\textbf{It tells me that I love you , It tells me you love me }}$$
-$${\color{#15907d}\textbf{I know i must destroy it , or it will destroy me ,}}$$
+$${\color{#15907d}\textbf{I know I must destroy it , or it will destroy me ,}}$$
 $${\color{#126f77}\textbf{Please don't call , don't try contact me , I don't want to do karaoke .}}$$
 $${\color{#0f5070}\textbf{I'm getting over you , I'm getting over you .}}$$
 $${\color{#0b3f59}\textbf{You don't know , but you are HUNTING me . I need to do my own thing you see .}}$$
