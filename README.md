@@ -7,7 +7,7 @@
 
 <div/>
 
-$${\color{#2dd9bf}\textbf{Id g}}$$ $${\color{#26c4ac}\textbf{ive you}}$$
+$${\color{#2dd9bf}\textbf{Id g}}$$$${\color{#26c4ac}\textbf{ive you}}$$
 $${\color{#15907d}\textbf{my whol}}$$
 $${\color{#126f77}\textbf{e hear}}$$
 $${\color{#0f5070}\textbf{t if i jus}}$$
