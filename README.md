@@ -26,6 +26,37 @@ hmmhm
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
   
   <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> 
+
+  <details><summary> $${\color{#f17c23}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$:</summary>
+
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖇𝖎𝖌𝖌𝖊𝖘𝖙 𝖋𝖆𝖓 𝖔𝖋 𝖒𝖒12 !](https://github.com/Bunny-town) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pony-town-nominations) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇 !](https://github.com/Bunny-town) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/THE-TEMPIST) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/pony-town-nominations) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/Knox-Event) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/piddlesjet) $${\color{#f17c23}\textbf{ෆ᧓}}$$
+
+$${\color{#b90b35}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#b90b35}\textbf{ෆ᧓}}$$
+
+$${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
   
   </p> </td> </tr> </table></div>
 
