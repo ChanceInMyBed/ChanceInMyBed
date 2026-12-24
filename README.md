@@ -11,6 +11,8 @@
 
 </div>
 
+   ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
@@ -28,6 +30,8 @@ hmmhm
   <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> 
   
   </p> </td> </tr> </table></div>
+
+ ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
 ![aaa](https://64.media.tumblr.com/8da507dfe208833612e9b6ad58d583e5/307b1458c92e7b70-e8/s100x200/4b42650a12551c7c51139b4aac6ef160c762b6c7.gifv)
 ![](https://64.media.tumblr.com/0db74071040675ae4966f0df79ed5674/307b1458c92e7b70-c3/s100x200/d75f64effd1a185395cd92de2814ad4c732f834f.gifv)
