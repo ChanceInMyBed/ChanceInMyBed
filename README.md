@@ -87,7 +87,7 @@ $${\color{#bd0c32}\textbf{𝐛𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐦 𝐛𝐚𝐝
 
    <div align="center">
   
-  <img width="367" height="514" alt="Untitled48_Restored_20261224015611" src="https://github.com/user-attachments/assets/3a68c727-6ca0-41c8-837f-ad3db05161fd" />
+  <img width="400" height="500" alt="Untitled51_20261224020653" src="https://github.com/user-attachments/assets/4e2b01eb-a86e-41fd-8975-138f87562b9b" />
 
   </div>
   
