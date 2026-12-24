@@ -104,6 +104,8 @@ $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 
 <img width="1216" height="259" alt="Untitled50_20261224010509" src="https://github.com/user-attachments/assets/ff17f0cf-681b-4d14-9968-2bd7fc2aed25" />
 
+$${\color{#f17c23}\textsf{𝑰𝒄𝒉𝒂𝒏𝒄𝒆 ,, 𝒂𝒏𝒅 𝒍𝒐𝒘𝒌 𝒔𝒑𝒆𝒆𝒅𝒊𝒏𝒈𝒃𝒖𝒍𝒍𝒆𝒕 𝒎 𝒇𝒂𝒗 𝒔𝒉𝒊𝒑𝒔 𝒐𝒎𝒈}}$$
+
 ![](https://adriansblinkiecollection.neocities.org/dividers/firedivider.gif)
 
 </div>
