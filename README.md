@@ -34,6 +34,7 @@ $${\color{#bd0c32}\textbf{꒰ྀི ──  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ �
 
 ![](https://64.media.tumblr.com/dadeb9b1d1f53f5549af684f5a58484c/a8ab7cd365f55831-60/s250x400/e3ab355a16f352a2c077457b2816472f261f918a.gifv)
 
+$${\color{#bd0c32}\textbf{𝐢 𝐜𝐚𝐫𝐞 𝐛𝐨𝐮𝐭 𝐦𝐲 𝐟𝐫𝐢𝐞𝐧𝐝𝐬 𝐛𝐢𝐭𝐜𝐡 𝐨𝐟𝐟 𝐢𝐟 𝐮 𝐰𝐚𝐧𝐭 𝐭𝐨 𝐛𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐦 𝐛𝐚𝐝𝐥𝐲 𝐭𝐨𝐨}}$$
   
   </p> </td>
 
