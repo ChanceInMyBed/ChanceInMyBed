@@ -19,6 +19,8 @@
 
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
 
+![](https://artwork.neocities.org/dividers/810858kmywd3riot.gif)
+
 $${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 ⏔ ⏔ ⏔ ⏔}}$$
 
 [![](https://64.media.tumblr.com/4d8f6b37d55b448943fdbc73823b8db4/307b1458c92e7b70-b1/s100x200/3afdebb64b698117bc8b0d4f6c02c58981def9dc.gifv)](https://ichancemaxxeds.straw.page)
