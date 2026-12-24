@@ -50,7 +50,7 @@ $${\color{#bd0c32}\textbf{𝐛𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐦 𝐛𝐚𝐝
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
   
-  <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> 
+  <img width="367" height="514" alt="Untitled48_Restored_20261224015611" src="https://github.com/user-attachments/assets/3a68c727-6ca0-41c8-837f-ad3db05161fd" />
 
   <div align="center">
 
