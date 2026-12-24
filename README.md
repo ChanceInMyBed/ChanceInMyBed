@@ -78,10 +78,6 @@ $${\color{#bd0c32}\textbf{𝐢 𝐜𝐚𝐫𝐞 𝐛𝐨𝐮𝐭 𝐦𝐲 𝐟�
 $${\color{#bd0c32}\textbf{𝐛𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐦 𝐛𝐚𝐝𝐥𝐲 𝐭𝐨𝐨}}$$
 
 <img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/29acc8fa-8a05-4425-a75e-3d02db3cf541" />
-
-
-<img width="349" height="25" alt="image" src="https://github.com/user-attachments/assets/6111ac73-b86c-46ed-b69a-520ace9949f2" />
-
   
   </p> </td>
 
