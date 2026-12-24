@@ -12,12 +12,21 @@
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> hmmhm </p> </td>
-
-
-<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> </p> </td> </tr> </table></div>
-
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
+  
 ![](https://64.media.tumblr.com/4d8f6b37d55b448943fdbc73823b8db4/307b1458c92e7b70-b1/s100x200/3afdebb64b698117bc8b0d4f6c02c58981def9dc.gifv)
+
+hmmhm
+  
+  </p> </td>
+
+
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
+  
+  <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> 
+  
+  </p> </td> </tr> </table></div>
+
 ![aaa](https://64.media.tumblr.com/8da507dfe208833612e9b6ad58d583e5/307b1458c92e7b70-e8/s100x200/4b42650a12551c7c51139b4aac6ef160c762b6c7.gifv)
 ![](https://64.media.tumblr.com/0db74071040675ae4966f0df79ed5674/307b1458c92e7b70-c3/s100x200/d75f64effd1a185395cd92de2814ad4c732f834f.gifv)
 ![](https://64.media.tumblr.com/dd0b291a3a3f98fc2e50bbf8e63f449b/307b1458c92e7b70-92/s100x200/bec26225aa4bfd0c0ede8db538f07e7a5d720d34.gifv)
