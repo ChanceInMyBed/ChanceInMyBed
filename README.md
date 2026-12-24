@@ -54,7 +54,7 @@ $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 
 </div>
    
-<img width="437" height="202" alt="Untitled48_Restored_20261224030859" src="https://github.com/user-attachments/assets/63e855fb-1ab0-4203-857f-230d0920abdf" />
+
 
 $${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 ⏔ ⏔ ⏔ ⏔}}$$
 
@@ -76,8 +76,6 @@ $${\color{#bd0c32}\textbf{꒰ྀི ──  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ �
 
 $${\color{#bd0c32}\textbf{𝐢 𝐜𝐚𝐫𝐞 𝐛𝐨𝐮𝐭 𝐦𝐲 𝐟𝐫𝐢𝐞𝐧𝐝𝐬 𝐛𝐢𝐭𝐜𝐡 𝐨𝐟𝐟 𝐢𝐟 𝐮 𝐰𝐚𝐧𝐭 𝐭𝐨}}$$
 $${\color{#bd0c32}\textbf{𝐛𝐨𝐭𝐡𝐞𝐫 𝐭𝐡𝐞𝐦 𝐛𝐚𝐝𝐥𝐲 𝐭𝐨𝐨}}$$
-
-<img width="381" height="185" alt="Untitled48_Restored_20261224030901" src="https://github.com/user-attachments/assets/7fa4bf0e-a6a4-46ac-b530-6a3416febee1" />
   
   </p> </td>
 
