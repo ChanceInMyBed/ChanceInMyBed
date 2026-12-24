@@ -17,8 +17,23 @@
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
   
 ![](https://64.media.tumblr.com/4d8f6b37d55b448943fdbc73823b8db4/307b1458c92e7b70-b1/s100x200/3afdebb64b698117bc8b0d4f6c02c58981def9dc.gifv)
+
+
+$${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 ⏔ ⏔ ⏔ ⏔}}$$
+
+[<img width="88" height="31" alt="image" src="https://github.com/user-attachments/assets/043ae3a4-85b8-44f7-a8dd-8ee6a8de07d2" />](https://ichancemaxxeds.straw.page)
+
+
+$${\color{#f17c23}\textbf{𝖇𝖊𝖘𝖙 𝖛𝖎𝖊𝖜𝖊𝖉 𝖔𝖓 𝖕𝖈 𝖙𝖞 ♡}}$$
+
+$${\color{#f17c23}\textbf{᧔ෆ᧓}}$$
+
+$${\color{#f17c23}\textbf{𓆩 𝖔𝖕𝖊𝖓 𝖙𝖔 𝖒𝖆𝖐𝖊 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 = 𝖆𝖘𝖐 / 𝖜𝖍𝖎𝖘𝖕𝖊𝖗 𝖙𝖔 𝖆𝖉𝖉 𓆪}}$$
+
+$${\color{#f17c23}\textbf{꒰ྀི ──  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔ ── ꒱ིྀ}}$$
+
 ![](https://64.media.tumblr.com/dadeb9b1d1f53f5549af684f5a58484c/a8ab7cd365f55831-60/s250x400/e3ab355a16f352a2c077457b2816472f261f918a.gifv)
-hmmhm
+
   
   </p> </td>
 
