@@ -97,8 +97,6 @@ $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 
 <img width="1216" height="259" alt="Untitled50_20261224010509" src="https://github.com/user-attachments/assets/ff17f0cf-681b-4d14-9968-2bd7fc2aed25" />
 
-</div>
-
 ![](https://adriansblinkiecollection.neocities.org/dividers/firedivider.gif)
 
-
+</div>
