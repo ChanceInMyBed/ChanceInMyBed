@@ -27,6 +27,8 @@ hmmhm
   
   <img width="400" height="500" alt="Untitled51_20261224010652" src="https://github.com/user-attachments/assets/c4f1082d-0331-4983-b72f-c376652d0a7e" /> 
 
+  <div align="center">
+
   <details><summary> $${\color{#f17c23}\textbf{𝕹𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 ! :}}$$:</summary>
 
 
@@ -57,6 +59,8 @@ $${\color{#f17c23}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆�
 $${\color{#b90b35}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#b90b35}\textbf{ෆ᧓}}$$
 
 $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
+
+</div>
   
   </p> </td> </tr> </table></div>
 
