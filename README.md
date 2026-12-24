@@ -54,7 +54,7 @@ $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 
 </div>
 
-![](https://artwork.neocities.org/dividers/810858kmywd3riot.gif)
+<img width="1280" height="102" alt="image" src="https://github.com/user-attachments/assets/2fcf4988-0c42-4a3d-880e-a58110b0375c" />
 
 $${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 ⏔ ⏔ ⏔ ⏔}}$$
 
