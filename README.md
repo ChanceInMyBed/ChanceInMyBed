@@ -1,5 +1,7 @@
 <div align="center">
 
+   ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=Sniped+gays​+⋆⁺&color=ad0824)
+
 ![](https://64.media.tumblr.com/dadeb9b1d1f53f5549af684f5a58484c/a8ab7cd365f55831-60/s250x400/e3ab355a16f352a2c077457b2816472f261f918a.gifv)
 
 <img width="1301" height="2048" alt="Untitled49_20261224010352" src="https://github.com/user-attachments/assets/7eae12f5-de58-4233-bd8c-2ee6706bf515" />
@@ -37,4 +39,6 @@ hmmhm
 ![](https://64.media.tumblr.com/93baf57cdb058ca1e7acdcacdd0f2783/307b1458c92e7b70-d6/s100x200/07c01026bb91836530b78df9dc6a70fa39a57434.gifv)
 
 <img width="1216" height="259" alt="Untitled50_20261224010509" src="https://github.com/user-attachments/assets/ff17f0cf-681b-4d14-9968-2bd7fc2aed25" />
+
+
 
