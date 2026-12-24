@@ -56,7 +56,7 @@ $${\color{#f17c23}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
    
 
 
-$${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 / CURRENTLY WIP}}$$
+$${\color{#f17c23}\textbf{𝕷𝖆𝖑𝖆𝖑𝖑𝖆𝖆 . 𝖒𝖆𝖐𝖊 𝖘𝖚𝖗𝖊 𝖙𝖔 𝖛𝖎𝖘𝖎𝖙 𝖘𝖙𝖗𝖆𝖜 / WIP RN}}$$
 
 [![](https://64.media.tumblr.com/4d8f6b37d55b448943fdbc73823b8db4/307b1458c92e7b70-b1/s100x200/3afdebb64b698117bc8b0d4f6c02c58981def9dc.gifv)]()
 
