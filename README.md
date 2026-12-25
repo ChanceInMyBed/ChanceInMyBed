@@ -9,8 +9,7 @@
 
 <img width="1301" height="2048" alt="Untitled49_20261224010352" src="https://github.com/user-attachments/assets/7eae12f5-de58-4233-bd8c-2ee6706bf515" />
 
-<img width="305" height="45" alt="Untitled51_20261224010820" src="https://github.com/user-attachments/assets/e4ae5b30-0312-4c28-bd36-815685a6a40b" />
-<img width="305" height="45" alt="Untitled51_20261224010820" src="https://github.com/user-attachments/assets/e4ae5b30-0312-4c28-bd36-815685a6a40b" />
+<img width="1097" height="189" alt="Untitled50_20261225223948" src="https://github.com/user-attachments/assets/fe08d738-0071-479a-9a37-45970c11584a" />
 
    ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
 
