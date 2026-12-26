@@ -3,13 +3,14 @@
     <tr>
       <td align="center" width="380">  
         
-   ⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) ︶⋆︶_˗ˏˋ ★  ˎˊ˗ ⋆
+ $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ }}$$  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ }}$$
       
   </td>
       <td align="left" width="570">"🇸​🇳​🇮​🇵​🇪​ 🇹​🇭​🇦​🇹​ 🇾​🇦​ 🇫​🇷​🇮​🇨​🇰​🇮​🇳​' 🇨​🇴​🇼​🇦​🇷​🇩​ !"</td>
     </tr>
   </table>
 </div>
+
 
 
 
