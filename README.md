@@ -149,12 +149,44 @@ $${\color{#d2147f}\textbf{𝖍𝖊𝖗𝖊 !}}$$
   
   <div align="center">
     
-  $${\color{#bf205c}\textbf{ ♡ ‧₊˚ 𝕸𝖊𝖎𝖓 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 𝖑𝖞 𝖆𝖑𝖑 𝖘𝖔 𝖒𝖚𝖈𝖍 !. .˚₊‧ ♡ :}}$$
+  $${\color{#bf205c}\textbf{ ♡ ‧₊˚ 𝕸𝖞 𝖓𝖔𝖒𝖎𝖓𝖆𝖙𝖎𝖔𝖓𝖘 𝖆𝖗𝖊 𝖍𝖊𝖗𝖊 𝖎𝖒 𝖘𝖙𝖎𝖑𝖑 𝖌𝖊𝖙𝖙𝖎𝖓𝖌 𝖒𝖔𝖗𝖊 𝖙𝖗𝖚𝖘𝖙 𝖒𝖊 . . .. .˚₊‧ ♡ :}}$$
 
 $${\color{#e43376}\textbf{꒰ྀི  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔  ꒱ིྀ}}$$ 
 
-Yukos !
-![](![aaa](https://64.media.tumblr.com/8da507dfe208833612e9b6ad58d583e5/307b1458c92e7b70-e8/s100x200/4b42650a12551c7c51139b4aac6ef160c762b6c7.gifv))(https://github.com/sweetprecision)
+<details><summary> $${\color{#8f0fab}\textbf{𝕮𝖑𝖎𝖈𝖐 𝕳𝖊𝖗𝖊 𝖋𝖔𝖗 𝖆 𝖋𝖆𝖙 𝖑𝖎𝖘𝖙 . ! :}}$$:</summary>
+
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖇𝖎𝖌𝖌𝖊𝖘𝖙 𝖋𝖆𝖓 𝖔𝖋 𝖒𝖒12 !](https://github.com/Bunny-town) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$  [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 𝖒𝖆𝖞 𝖒𝖆𝖉𝖓𝖊𝖘𝖘 2012](https://github.com/pt-fandom) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pt-of-forsaken) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖎𝖙𝖗𝖆𝖕𝖕𝖊𝖉 !](https://github.com/pony-town-nominations) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/pt-everypony) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇 !](https://github.com/Bunny-town) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖕𝖗𝖊𝖙𝖙𝖎𝖊𝖘𝖙 𝖌𝖎𝖙𝖍𝖚𝖇𝖘 !](https://github.com/THE-TEMPIST) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/pony-town-nominations) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/Knox-Event) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/piddlesjet) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
+$${\color{#e43376}\textbf{꒰ྀི১}}$$ [𝕹𝖆𝖚𝖌𝖍𝖙𝖞 𝖑𝖎𝖘𝖙 !](https://github.com/PT-OF-CHRISTMAS) $${\color{#e43376}\textbf{ෆ᧓}}$$
+
+$${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 . ᧓}}$$
+
+</div>
+
+<img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
 
 </div>
 
