@@ -98,38 +98,63 @@ $${\color{#f6488a}\textbf{𝐒𝐨𝐫𝐢 𝐢𝐟 𝐢𝐭𝐬 𝐚𝐥𝐨�
 
 <img width="1250" height="180" alt="Untitled56_20261226031939" src="https://github.com/user-attachments/assets/2349b0c6-a185-4e9c-bb68-056e6b1c6214" />
 
-<img width="1250" height="180" alt="Untitled56_20261226032113" src="https://github.com/user-attachments/assets/0bb34760-1deb-44f3-bd2b-5f286ada27ad" />
-
-<img width="300" height="400" alt="Untitled57_20261226033456" src="https://github.com/user-attachments/assets/afeeb89c-7aad-4d43-8041-15a1c558d4fe" />
-
-<img width="300" height="400" alt="Untitled57_20261226033458" src="https://github.com/user-attachments/assets/96071a5e-2553-498b-956e-dd25f7e8baef" />
-
-<img width="300" height="400" alt="Untitled57_20261226033758" src="https://github.com/user-attachments/assets/147812c2-8c9b-48fb-b7a3-655ecb15d19e" />
-
-<img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
-
-  <img width="600" height="400" alt="Untitled58_20261226033904" src="https://github.com/user-attachments/assets/184b97a5-664c-4192-bc19-df270e5f204f" />
-
-<img width="364" height="384" alt="Untitled55_20261226042518" src="https://github.com/user-attachments/assets/066b341c-df9d-4c9d-9b05-6289a681c809" />
-
-<img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" />
-
-. 
-.
-
 <table>
   <tr>
     <td align="center" width="33%">
-      <b>Box 1</b><br>
+      <b></b><br>
       <img width="300" height="400" alt="Untitled57_20261226033458" src="https://github.com/user-attachments/assets/96071a5e-2553-498b-956e-dd25f7e8baef" />
     </td>
     <td align="center" width="33%">
-      <b>Box 2</b><br>
-      Middle text here
-    </td>
+      <b> <img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" /></b><br>
+
+  $${\color{#8f0fab}\textbf{˚₊‧꒰ა 𝕾𝖍𝖎𝖕𝖘 𝖆𝖓𝖉 𝖈𝖍𝖆𝖗𝖆𝖈𝖙𝖊𝖗𝖘 𝖎 𝖑𝖔𝖛𝖊 ! ໒꒱ ‧₊˚}}$$
+
+$${\color{#d2147f}\textbf{˚₊‧꒰ა 𝕾𝖍𝖎𝖕𝖘 : 𝕸𝖆𝖎𝖓𝖑𝖞 , 𝖎𝖈𝖍𝖆𝖓𝖈𝖊 , 𝖘𝖕𝖊𝖊𝖉𝖎𝖓𝖌}}$$
+$${\color{#d2147f}\textbf{ 𝖇𝖚𝖑𝖑𝖊𝖙 , 𝖋𝖗𝖔𝖟𝖊𝖓𝖉𝖊𝖇𝖙 , 𝕭𝖑𝖚𝖓𝖙 𝕿𝖗𝖆𝖚𝖒𝖆 }}$$
+$${\color{#d2147f}\textbf{( 𝖆𝖘 𝖎𝖓 𝖋𝖗𝖎𝖊𝖓𝖉𝖘𝖍𝖎𝖕 . ) ໒꒱ ‧₊˚}}$$
+
+$${\color{#8f0fab}\textbf{˚₊‧꒰ა 𝕮𝖍𝖆𝖗𝖆𝖈𝖙𝖊𝖗𝖘 𝖒𝖆𝖎𝖓𝖑𝖞 𝖎 𝖑𝖔𝖛𝖊 𝖙𝖔𝖔 𝖒𝖚𝖈𝖍. : ໒꒱ ‧₊˚}}$$
+
+$${\color{#d2147f}\textbf{𝕴𝖙𝖗𝖆𝖕𝖕𝖊𝖉 , 𝕿𝖗𝖆𝖛𝖎𝖘 , 𝕯𝖊𝖛𝖎𝖓 ( 𝖙𝖒𝖎𝖗𝖇 ) }}$$
+$${\color{#d2147f}\textbf{, 𝕬𝖑𝖑 𝖔𝖋 𝖙𝖍𝖊 𝖙𝖋2 𝖒𝖊𝖗𝖈𝖘 , 𝕾𝖔𝖚𝖑 / 𝕺𝖗𝖊𝖔  | 𝖉𝖔𝖓𝖙}}$$
+$${\color{#d2147f}\textbf{𝖑𝖊𝖆𝖛𝖊 𝖒𝖊 | , 𝕿𝖍𝖔𝖒𝖆𝖘 , 𝖘𝖐𝖎𝖙𝖙𝖑𝖊𝖘 ( 𝖍𝖜𝖜𝖍𝖕 ) ,}}$$
+$${\color{#d2147f}\textbf{, 𝕮𝖔𝖓𝖙𝖗𝖆𝖈𝖙𝖊𝖊 / 𝕮𝖍𝖆𝖓𝖈𝖊 , 𝖑𝖔𝖓𝖊𝖑𝖞 𝖙𝖗𝖊𝖊 }}$$
+$${\color{#d2147f}\textbf{, 𝖆𝖓𝖉 𝖕𝖗𝖔𝖇 𝖑𝖔𝖙 𝖒𝖔𝖗𝖊 𝖇𝖚𝖙 𝖎 𝖉𝖎𝖉𝖎𝖓𝖙 𝖑𝖎𝖘𝖙 𝖙𝖍𝖊𝖒 𝖎𝖓}}$$
+$${\color{#d2147f}\textbf{𝖍𝖊𝖗𝖊 !}}$$
+
+  <img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
+  
+   </td>
     <td align="center" width="33%">
-      <b>Box 3</b><br>
+      <b></b><br>
       <img width="300" height="400" alt="Untitled57_20261226033456" src="https://github.com/user-attachments/assets/afeeb89c-7aad-4d43-8041-15a1c558d4fe" />
     </td>
   </tr>
 </table>
+
+<img width="1250" height="180" alt="Untitled56_20261226032113" src="https://github.com/user-attachments/assets/0bb34760-1deb-44f3-bd2b-5f286ada27ad" />
+
+
+<div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
+
+
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <img width="600" height="400" alt="Untitled58_20261226033904" src="https://github.com/user-attachments/assets/184b97a5-664c-4192-bc19-df270e5f204f" /></p> </td>
+
+
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p>
+  
+  <div align="center">
+    
+  $${\color{#bf205c}\textbf{ ♡ ‧₊˚ 𝕸𝖊𝖎𝖓 𝖋𝖗𝖎𝖊𝖓𝖉𝖘 𝖑𝖞 𝖆𝖑𝖑 𝖘𝖔 𝖒𝖚𝖈𝖍 !. .˚₊‧ ♡ :}}$$
+
+$${\color{#e43376}\textbf{꒰ྀི  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔  ꒱ིྀ}}$$ 
+
+</div>
+
+
+</p> </td> </tr> </table></div>
+
+<div align="center">
+  
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+  </div>
