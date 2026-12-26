@@ -66,7 +66,7 @@
 
 <img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" />
 
-<details><summary> 𝕬𝖇𝖔𝖚𝖙 𝖒𝖊 , 𝖘𝖍𝖔𝖗𝖙𝖊𝖓𝖊𝖉 . :</summary>
+<details><summary> 𝕬𝖇𝖔𝖚𝖙 𝖒𝖊 , 𝖘𝖍𝖔𝖗𝖙𝖊𝖓𝖊𝖉 . ˚₊‧ ♡ :</summary>
 
 <div align="center">
 
@@ -76,7 +76,7 @@
 
 </details>
 
-<details><summary> 𝕸𝖞 𝖎𝖘𝖘𝖚𝖊𝖘 , 𝖇𝖔𝖚𝖙 𝖎𝖙 𝖖𝖚𝖎𝖈𝖐𝖑𝖞 . :</summary>
+<details><summary> 𝕸𝖞 𝖎𝖘𝖘𝖚𝖊𝖘 , 𝖇𝖔𝖚𝖙 𝖎𝖙 𝖖𝖚𝖎𝖈𝖐𝖑𝖞 . ˚₊‧ ♡ :</summary>
 
 <div align="center">
   
