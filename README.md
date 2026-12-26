@@ -217,3 +217,8 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 ![](https://64.media.tumblr.com/2d45a48d46c1238e4aed82ac1ee4fc82/307b1458c92e7b70-83/s100x200/c6d22a7f1e6926958a8c3878acf26e6dc92e392f.gifv)
 ![](https://64.media.tumblr.com/93baf57cdb058ca1e7acdcacdd0f2783/307b1458c92e7b70-d6/s100x200/07c01026bb91836530b78df9dc6a70fa39a57434.gifv)
  </div>
+ 
+<div align="center">
+  
+$${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
+  </div>
