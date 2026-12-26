@@ -132,11 +132,13 @@ $${\color{#d2147f}\textbf{𝖍𝖊𝖗𝖊 !}}$$
   </tr>
 </table>
 
-<img width="1250" height="180" alt="Untitled56_20261226032113" src="https://github.com/user-attachments/assets/0bb34760-1deb-44f3-bd2b-5f286ada27ad" />
-
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
+<div align="center">
+  
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+  </div>
 
 <tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <img width="600" height="400" alt="Untitled58_20261226033904" src="https://github.com/user-attachments/assets/184b97a5-664c-4192-bc19-df270e5f204f" /></p> </td>
 
@@ -155,6 +157,13 @@ $${\color{#e43376}\textbf{꒰ྀི  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔  
 </p> </td> </tr> </table></div>
 
 <div align="center">
+  
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+  </div>
+
+  <img width="1250" height="180" alt="Untitled56_20261226032113" src="https://github.com/user-attachments/assets/0bb34760-1deb-44f3-bd2b-5f286ada27ad" />
+
+  <div align="center">
   
 ![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
   </div>
