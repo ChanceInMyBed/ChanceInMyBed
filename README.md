@@ -153,6 +153,9 @@ $${\color{#d2147f}\textbf{𝖍𝖊𝖗𝖊 !}}$$
 
 $${\color{#e43376}\textbf{꒰ྀི  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔  ꒱ིྀ}}$$ 
 
+Yukos !
+![](![aaa](https://64.media.tumblr.com/8da507dfe208833612e9b6ad58d583e5/307b1458c92e7b70-e8/s100x200/4b42650a12551c7c51139b4aac6ef160c762b6c7.gifv))(https://github.com/sweetprecision)
+
 </div>
 
 
