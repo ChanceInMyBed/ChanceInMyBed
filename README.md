@@ -21,7 +21,13 @@
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> hmmhm </p> </td>
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> 
+
+𝕳𝖆𝖑𝖑𝖔 , 𝖜𝖊𝖑𝖈𝖔𝖒𝖊 𝖙𝖔 𝖒𝖞 𝖑𝖎𝖙𝖙𝖑𝖊 𝖜𝖔𝖗𝖑𝖉 .
+
+
+
+</p> </td>
 
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"> <p>
