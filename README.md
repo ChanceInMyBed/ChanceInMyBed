@@ -33,7 +33,7 @@ $${\color{#e43376}\textbf{꒰ྀི  ⏔ ⏔ ⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔ ⏔ ⏔  
 
 </div>
 
-<details><summary> $${\color{#f6488a}\textbf{𝕬𝖇𝖔𝖚𝖙 𝖒𝖊 , 𝖘𝖍𝖔𝖗𝖙𝖊𝖓𝖊𝖉 . ˚₊‧ ♡ :}}$$ </summary>
+<details><summary> $${\color{#f6488a}\textbf{𝕬𝖇𝖔𝖚𝖙 𝖒𝖊 . ˚₊‧ ♡ :}}$$ </summary>
 
 <div align="center">
 
@@ -73,6 +73,7 @@ $${\color{#e43376}\textbf{꒰ྀི  ────⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔──
 
 
 $${\color{#f6488a}\textbf{𝐒𝐨𝐫𝐢 𝐢𝐟 𝐢𝐭𝐬 𝐚𝐥𝐨𝐭 𝐭𝐨 𝐫𝐞𝐚𝐝 𝐢 𝐭𝐫𝐢𝐞𝐝 𝐭𝐨 𝐬𝐡𝐨𝐫𝐭𝐞𝐧 𝐢𝐭 𝐚𝐬 𝐦𝐮𝐜𝐡 !}}$$
+$${\color{#f6488a}\textbf{𝐦𝐮𝐜𝐡 !}}$$
 
 <img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
 
