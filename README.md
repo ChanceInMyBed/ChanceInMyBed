@@ -114,3 +114,22 @@ $${\color{#f6488a}\textbf{𝐒𝐨𝐫𝐢 𝐢𝐟 𝐢𝐭𝐬 𝐚𝐥𝐨�
 
 <img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" />
 
+. 
+.
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <b>Box 1</b><br>
+      <img width="300" height="400" alt="Untitled57_20261226033458" src="https://github.com/user-attachments/assets/96071a5e-2553-498b-956e-dd25f7e8baef" />
+    </td>
+    <td align="center" width="33%">
+      <b>Box 2</b><br>
+      Middle text here
+    </td>
+    <td align="center" width="33%">
+      <b>Box 3</b><br>
+      <img width="300" height="400" alt="Untitled57_20261226033456" src="https://github.com/user-attachments/assets/afeeb89c-7aad-4d43-8041-15a1c558d4fe" />
+    </td>
+  </tr>
+</table>
