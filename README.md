@@ -1,10 +1,4 @@
 <div align="center">
-
-![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
-
-</div>
-
-<div align="center">
   <table width="950">
     <tr>
       <td align="center" width="380">  
@@ -98,6 +92,12 @@ $${\color{#f6488a}\textbf{𝐦𝐮𝐜𝐡 !}}$$
 </div>
 
 <img width="1250" height="180" alt="Untitled56_20261226031939" src="https://github.com/user-attachments/assets/2349b0c6-a185-4e9c-bb68-056e6b1c6214" />
+
+<div align="center">
+
+![](https://camo.githubusercontent.com/c46f68e22ae0404860f91eb1a4bd5d1c7617cdf3bfbf6cb5fc89e31e58da612e/68747470733a2f2f66696c652e67617264656e2f5a3177734c736b4a78526959326f504a2f4d61676963446562742f646976696465722e67696676)
+
+</div>
 
 <table>
   <tr>
