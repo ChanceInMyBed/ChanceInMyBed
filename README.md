@@ -3,7 +3,7 @@
     <tr>
       <td align="center" width="380">  
         
-<a href="https://visitorbadge.io/status?path=ChanceInMyBed%2F"><img src="https://api.visitorbadge.io/api/daily?path=ChanceInMyBed%2F&label=%CA%9A%E2%99%A1%C9%9E%20%E2%82%8A%CB%9A%E2%8A%B9%20%20Headshots%20%E2%8A%B9%CB%9A%E2%82%8A%20%CA%9A%E2%99%A1%C9%9E&labelColor=%23910a5f&countColor=%236b0760&style=flat-square&labelStyle=lower" /></a>
+<a href="https://visitorbadge.io/status?path=ChanceInMyBed%2F"><img src="https://api.visitorbadge.io/api/daily?path=ChanceInMyBed%2F&label=Boom%20%2C%20Headshots&labelColor=%23e23275&countColor=%23ca0b54&style=flat-square&labelStyle=lower" /></a>
  
   </td>
       <td align="left" width="570">" Snnnipppe that ya frickin' COWARD ! ! ! "</td>
@@ -27,7 +27,7 @@
     <tr>
       <td align="center" width="380">
         
-  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=Think+Fast+!​&color=b22a5f)</td>
+  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=Boink+!​&color=E23275)</td>
   
    <td align="left" width="570">testing testing</td>
     </tr>
