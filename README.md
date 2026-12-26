@@ -65,3 +65,15 @@
 <img width="364" height="384" alt="Untitled55_20261226042518" src="https://github.com/user-attachments/assets/066b341c-df9d-4c9d-9b05-6289a681c809" />
 
 <img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" />
+
+<details><summary> twoj stary :</summary>
+
+blah blah
+
+</details>
+
+<details><summary> twoj stary 2 :</summary>
+
+blahh
+
+</details>
