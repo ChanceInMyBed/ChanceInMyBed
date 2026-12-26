@@ -1,8 +1,12 @@
 <div align="center">
   <table width="950">
     <tr>
-      <td align="center" width="380">hmmhm</td>
-      <td align="left" width="570">testing testing</td>
+      <td align="center" width="380">  
+        
+   ⋆ ˗ˏˋ ★ ˎˊ˗_︶⋆︶ ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) ︶⋆︶_˗ˏˋ ★  ˎˊ˗ ⋆
+      
+  </td>
+      <td align="left" width="570">"🇸​🇳​🇮​🇵​🇪​ 🇹​🇭​🇦​🇹​ 🇾​🇦​ 🇫​🇷​🇮​🇨​🇰​🇮​🇳​' 🇨​🇴​🇼​🇦​🇷​🇩​ !"</td>
     </tr>
   </table>
 </div>
