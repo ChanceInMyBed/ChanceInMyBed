@@ -223,5 +223,10 @@ $${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
 </p></p> </td>
 
 
-<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> testing testing </p> </td> </tr> </table></div>
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
+
+$${\color{#e43376}\textbf{꒰ྀི 𝕬𝖉𝖉𝖊𝖉 𝖘𝖕𝖔𝖙𝖎𝖋𝖞 𝖍𝖊𝖗𝖊 𝖋𝖔𝖗 𝖋𝖚𝖓 :𝖕 ꒱ིྀ}}$$ 
+$${\color{#e43376}\textbf{꒰ྀི 𝕴 𝖗𝖊𝖆𝖑𝖞 𝖑𝖔𝖛𝖊 𝖒𝖚𝖘𝖎𝖈 𝖎𝖙 𝖇𝖗𝖎𝖓𝖌𝖘 𝖒𝖊 𝖏𝖔𝖞 ꒱ིྀ}}$$ 
+
+</p> </td> </tr> </table></div>
 
