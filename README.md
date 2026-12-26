@@ -3,7 +3,7 @@
     <tr>
       <td align="center" width="380">  
         
- $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ — ︶⋆︶ }}$$  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎˊ — ︶⋆︶ }}$$
+ $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎ ︶⋆︶ }}$$  ![](https://komarev.com/ghpvc/?username=ChanceInMyBed&label=⋆+ʜᴇᴀᴅꜱʜᴏᴛꜱ​+˳.&color=8838c8) $${\color{#b97cf1}\textbf{⋆ ˗ˏˋ ★ ˎ ︶⋆︶ }}$$
  
   </td>
       <td align="left" width="570">"🇸​🇳​🇮​🇵​🇪​ 🇹​🇭​🇦​🇹​ 🇾​🇦​ 🇫​🇷​🇮​🇨​🇰​🇮​🇳​' 🇨​🇴​🇼​🇦​🇷​🇩​ !"</td>
