@@ -216,7 +216,12 @@ $${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> hmmhm </p> </td>
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p><p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=640721&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false">
+  </a>
+</p></p> </td>
 
 
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p> testing testing </p> </td> </tr> </table></div>
+
