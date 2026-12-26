@@ -211,22 +211,10 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 $${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
   </div>
 
-
-
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p><p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=640721&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false">
-  </a>
-</p></p> </td>
-
-
-<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> 
-
-$${\color{#e43376}\textbf{꒰ྀི 𝕬𝖉𝖉𝖊𝖉 𝖘𝖕𝖔𝖙𝖎𝖋𝖞 𝖍𝖊𝖗𝖊 𝖋𝖔𝖗 𝖋𝖚𝖓 :𝖕 ꒱ིྀ}}$$ 
-$${\color{#e43376}\textbf{꒰ྀི 𝕴 𝖗𝖊𝖆𝖑𝖞 𝖑𝖔𝖛𝖊 𝖒𝖚𝖘𝖎𝖈 𝖎𝖙 𝖇𝖗𝖎𝖓𝖌𝖘 𝖒𝖊 𝖏𝖔𝖞 ꒱ིྀ}}$$ 
-
-</p> </td> </tr> </table></div>
-
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <a href="https://github.com/kittinan/spotify-github-profile">
+  <img width="160" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=640721&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false">
+</a>
+ </p> </td>
