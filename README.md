@@ -78,7 +78,9 @@ $${\color{#e43376}\textbf{꒰ྀི  ────⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔──
 $${\color{#f6488a}\textbf{𝐒𝐨𝐫𝐢 𝐢𝐟 𝐢𝐭𝐬 𝐚𝐥𝐨𝐭 𝐭𝐨 𝐫𝐞𝐚𝐝 𝐢 𝐭𝐫𝐢𝐞𝐝 𝐭𝐨 𝐬𝐡𝐨𝐫𝐭𝐞𝐧 𝐢𝐭 𝐚𝐬 𝐦𝐮𝐜𝐡 !}}$$
 $${\color{#f6488a}\textbf{𝐦𝐮𝐜𝐡 !}}$$
 
-<img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" alt="Untitled56" width="600">
+</p>
 
 
 </p> </td>
@@ -134,7 +136,9 @@ $${\color{#d2147f}\textbf{, 𝕮𝖔𝖓𝖙𝖗𝖆𝖈𝖙𝖊𝖊 / 𝕮𝖍�
 $${\color{#d2147f}\textbf{, 𝖆𝖓𝖉 𝖕𝖗𝖔𝖇 𝖑𝖔𝖙 𝖒𝖔𝖗𝖊 𝖇𝖚𝖙 𝖎 𝖉𝖎𝖉𝖎𝖓𝖙 𝖑𝖎𝖘𝖙 𝖙𝖍𝖊𝖒 𝖎𝖓}}$$
 $${\color{#d2147f}\textbf{𝖍𝖊𝖗𝖊 !}}$$
 
-  <img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
+  <p align="center">
+  <img src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" alt="Untitled56" width="600">
+</p>
   
    </td>
     <td align="center" width="33%">
@@ -196,7 +200,9 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 
 </div>
 
-<img width="1250" height="180" alt="Untitled56_20261226034918" src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1d556216-e68a-4772-955a-88b5073a5500" alt="Untitled56" width="600">
+</p>
 
 </div>
 
