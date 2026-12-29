@@ -119,7 +119,9 @@ $${\color{#f6488a}\textbf{𝐦𝐮𝐜𝐡 !}}$$
       <img width="300" height="400" alt="Untitled57_20261226033458" src="https://github.com/user-attachments/assets/96071a5e-2553-498b-956e-dd25f7e8baef" />
     </td>
     <td align="center" width="33%">
-      <b> <img width="1250" height="180" alt="Untitled56_20261226034946" src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" /></b><br>
+      <p align="center">
+  <img src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" alt="Untitled56" width="600">
+</p></b><br>
 
   $${\color{#8f0fab}\textbf{˚₊‧꒰ა 𝕾𝖍𝖎𝖕𝖘 𝖆𝖓𝖉 𝖈𝖍𝖆𝖗𝖆𝖈𝖙𝖊𝖗𝖘 𝖎 𝖑𝖔𝖛𝖊 ! ໒꒱ ‧₊˚}}$$
 
@@ -235,4 +237,3 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p>  <p align="center">
   <img src="https://github.com/user-attachments/assets/088a4a79-0a14-4948-9df4-2e4edc8d9e7e" alt="Untitled55" width="600">
 </p>  </p> </td> </tr> </table></div>
-
