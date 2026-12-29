@@ -122,7 +122,6 @@ $${\color{#f6488a}\textbf{𝐦𝐮𝐜𝐡 !}}$$
       <p align="center">
   <img src="https://github.com/user-attachments/assets/bd38272d-9115-46a2-8867-1dc8688ca888" alt="Untitled56" width="600">
 </p> </b><br>
-
   $${\color{#8f0fab}\textbf{˚₊‧꒰ა 𝕾𝖍𝖎𝖕𝖘 𝖆𝖓𝖉 𝖈𝖍𝖆𝖗𝖆𝖈𝖙𝖊𝖗𝖘 𝖎 𝖑𝖔𝖛𝖊 ! ໒꒱ ‧₊˚}}$$
 
 $${\color{#d2147f}\textbf{˚₊‧꒰ა 𝕾𝖍𝖎𝖕𝖘 : 𝕸𝖆𝖎𝖓𝖑𝖞 , 𝖎𝖈𝖍𝖆𝖓𝖈𝖊 , 𝖘𝖕𝖊𝖊𝖉𝖎𝖓𝖌}}$$
