@@ -227,3 +227,5 @@ $${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
   <img width="160" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=e43376&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false">
 </a>
  </p> </td>
+
+<img width="1296" height="840" alt="Untitled55_20261229034257" src="https://github.com/user-attachments/assets/088a4a79-0a14-4948-9df4-2e4edc8d9e7e" />
