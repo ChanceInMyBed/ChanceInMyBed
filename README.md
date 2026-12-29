@@ -217,15 +217,13 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
  
 <div align="center">
   
-$${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
-  </div>
 
 <div align="center"> <table style="width: 100%; max-width: 600px; text-align: left; border-collapse: collapse;">
 
 
-<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> <a href="https://github.com/kittinan/spotify-github-profile">
-  <img width="160" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=e43376&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false">
-</a>
- </p> </td>
+<tr> <td align="center" width="40%" valign="middle" style="border-right: 1px solid #444; padding: 15px;"> <p> $${\color{#bf205c}\textbf{None of the art of the page is mine !}}$$
+  
+  <img width="160" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31rhzyvrgbcz372slykofizxgqim&cover_image=true&theme=default&show_offline=true&background_color=e43376&interchange=false&profanity=false&hide_remaster=false&bar_color=ce365c&bar_color_cover=false"> </p> </td>
 
-<img width="1296" height="840" alt="Untitled55_20261229034257" src="https://github.com/user-attachments/assets/088a4a79-0a14-4948-9df4-2e4edc8d9e7e" />
+
+<td align="left" width="60%" valign="middle" style="padding: 20px;"><p> <img width="1296" height="840" alt="Untitled55_20261229034257" src="https://github.com/user-attachments/assets/088a4a79-0a14-4948-9df4-2e4edc8d9e7e" /> </p> </td> </tr> </table></div>
