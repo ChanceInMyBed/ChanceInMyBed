@@ -234,3 +234,5 @@ $${\color{#8f0fab}\textsf{, , , ᧔ 𝖜𝖆𝖎𝖙𝖎𝖓𝖌 , 𝖜𝖆𝖎�
 <td align="left" width="60%" valign="middle" style="padding: 20px;"><p>  <p align="center">
   <img src="https://github.com/user-attachments/assets/088a4a79-0a14-4948-9df4-2e4edc8d9e7e" alt="Untitled55" width="600">
 </p>  </p> </td> </tr> </table></div>
+
+$${\color{#e43376}\textbf{꒰ྀི  𝐝𝐧𝐢 𝐬𝐜𝐨𝐮𝐭 𝐱 𝐬𝐩𝐲 𝐬𝐡𝐢𝐩𝐩𝐞𝐫𝐬 𝐰𝐭𝐟 :𝐬𝐨𝐛: ꒱ིྀ}}$$
