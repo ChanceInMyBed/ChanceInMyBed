@@ -187,6 +187,8 @@ $${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒�
 
 $${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2!](https://github.com/Knox-Event) $${\color{#e43376}\textbf{ෆ᧓}}$$
 
+$${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝖕𝖙𝖘 𝖏𝖊𝖗𝖊𝖒𝖞 / 𝖘𝖈𝖔𝖚𝖙 𝖙𝖋2 // 𝖜𝖎𝖙𝖍 𝖒𝖆 𝖘𝖓𝖎𝖕𝖊𝖘 ](https://github.com/ponytown-nominations) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
+
 $${\color{#8f0fab}\textbf{꒰ྀི১}}$$ [𝕮𝖔𝖒𝖒𝖔𝖓 𝖉𝖔𝖈𝖐𝖘 𝖉𝖜𝖊𝖑𝖑𝖊𝖗 !](https://github.com/pt-everypony) $${\color{#8f0fab}\textbf{ෆ᧓}}$$
 
 $${\color{#e43376}\textbf{. .꒰ྀི১}}$$ [𝖈𝖍𝖗𝖔𝖓𝖎𝖈𝖆𝖑𝖑𝖞 𝖔𝖓𝖑𝖎𝖓𝖊 ! 24/7](https://github.com/THE-TEMPIST) $${\color{#e43376}\textbf{ෆ᧓}}$$
